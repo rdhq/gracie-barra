@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loja — Gracie Barra Braga | Kimonos, Faixas e Equipamento</title>
+<meta name="description" content="Loja oficial Gracie Barra Braga: kimonos (gi), faixas, rashguards e equipamento de Jiu-Jitsu. Entrega em Portugal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- Top bar -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <a href="tel:+351927773854"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.81.36 1.6.7 2.34a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.74-1.27a2 2 0 0 1 2.11-.45c.74.34 1.53.57 2.34.7A2 2 0 0 1 22 16.92z"/></svg>+351 927 773 854</a>
+    <a href="mailto:atendimento@gbbraga.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>atendimento@gbbraga.pt</a>
+    <span class="spacer"></span>
+    <a href="index.html#contacto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Rua Nova Santa Cruz 11, 4710-409 Braga</a>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-mark"><img src="assets/logo.png" alt="Gracie Barra Braga — Brazilian Jiu-Jitsu"></span>
+      <span class="nav-logo-text">GRACIE BARRA<small>BRAGA · PORTUGAL</small></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="index.html#sobre">Sobre Nós</a></li>
+      <li><a href="index.html#horarios">Horário de Aulas</a></li>
+      <li><a href="index.html#aula-gratis">Aula Teste Gratuita</a></li>
+      <li><a href="index.html#matricula">Matrícula</a></li>
+      <li><a href="loja.html" class="active">Loja</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm nav-cta" href="index.html#aula-gratis">Aula Grátis</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- Cabeçalho da loja -->
+<header class="shop-head">
+  <div class="container">
+    <span class="hero-eyebrow">Loja Oficial</span>
+    <h1>Equipa-te para o tatami</h1>
+    <p>Kimonos, faixas, rashguards e equipamento Gracie Barra. Qualidade aprovada pela academia, entrega em Portugal.</p>
+  </div>
+</header>
+
+<!-- Catálogo -->
+<section>
+  <div class="container">
+    <div class="shop-cats" id="cats">
+      <button class="chip active" data-cat="todos">Todos</button>
+      <button class="chip" data-cat="kimonos">Kimonos (Gi)</button>
+      <button class="chip" data-cat="faixas">Faixas</button>
+      <button class="chip" data-cat="rashguard">Rashguards</button>
+      <button class="chip" data-cat="acessorios">Acessórios</button>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+      <article class="product reveal" data-cat="kimonos">
+        <div class="product-img"><span class="product-tag">Oficial GB</span><img src="assets/training.jpg" alt="Kimono Gracie Barra adulto" loading="lazy"></div>
+        <div class="product-body">
+          <span class="cat">Kimono · Gi</span>
+          <h3>Kimono GB Adulto — Azul Marinho</h3>
+          <span class="product-price">€89,90</span>
+          <!-- Shopify Buy Button monta-se aqui (ver script no fim) -->
+          <div id="product-gi-adulto"></div>
+          <a class="btn btn-primary" href="#" data-fallback>Adicionar ao carrinho</a>
+        </div>
+      </article>
+
+      <article class="product reveal" data-cat="kimonos" data-d="1">
+        <div class="product-img"><img src="assets/mat.jpg" alt="Kimono infantil Gracie Barra" loading="lazy"></div>
+        <div class="product-body">
+          <span class="cat">Kimono · Gi</span>
+          <h3>Kimono GB Infantil — Branco</h3>
+          <span class="product-price">€59,90</span>
+          <a class="btn btn-primary" href="#" data-fallback>Adicionar ao carrinho</a>
+        </div>
+      </article>
+
+      <article class="product reveal" data-cat="faixas" data-d="2">
+        <div class="product-img"><span class="product-tag">Mais vendido</span><img src="assets/training.jpg" alt="Faixa de Jiu-Jitsu" loading="lazy"></div>
+        <div class="product-body">
+          <span class="cat">Faixa</span>
+          <h3>Faixa GB Premium — Azul</h3>
+          <span class="product-price">€24,90</span>
+          <a class="btn btn-primary" href="#" data-fallback>Adicionar ao carrinho</a>
+        </div>
+      </article>
+
+      <article class="product reveal" data-cat="rashguard" data-d="3">
+        <div class="product-img"><img src="assets/mat.jpg" alt="Rashguard Gracie Barra" loading="lazy"></div>
+        <div class="product-body">
+          <span class="cat">Rashguard</span>
+          <h3>Rashguard GB Manga Longa</h3>
+          <span class="product-price">€39,90</span>
+          <a class="btn btn-primary" href="#" data-fallback>Adicionar ao carrinho</a>
+        </div>
+      </article>
+
+      <article class="product reveal" data-cat="acessorios">
+        <div class="product-img"><img src="assets/training.jpg" alt="Mochila Gracie Barra" loading="lazy"></div>
+        <div class="product-body">
+          <span class="cat">Acessório</span>
+          <h3>Mochila de Treino GB</h3>
+          <span class="product-price">€44,90</span>
+          <a class="btn btn-primary" href="#" data-fallback>Adicionar ao carrinho</a>
+        </div>
+      </article>
+
+      <article class="product reveal" data-cat="acessorios" data-d="1">
+        <div class="product-img"><img src="assets/mat.jpg" alt="Protetor bucal" loading="lazy"></div>
+        <div class="product-body">
+          <span class="cat">Acessório</span>
+          <h3>Protetor Bucal + Estojo</h3>
+          <span class="product-price">€12,90</span>
+          <a class="btn btn-primary" href="#" data-fallback>Adicionar ao carrinho</a>
+        </div>
+      </article>
+
+      <article class="product reveal" data-cat="rashguard" data-d="2">
+        <div class="product-img"><img src="assets/training.jpg" alt="Calções de luta" loading="lazy"></div>
+        <div class="product-body">
+          <span class="cat">No-Gi</span>
+          <h3>Calções de Luta GB</h3>
+          <span class="product-price">€34,90</span>
+          <a class="btn btn-primary" href="#" data-fallback>Adicionar ao carrinho</a>
+        </div>
+      </article>
+
+      <article class="product reveal" data-cat="kimonos" data-d="3">
+        <div class="product-img"><img src="assets/mat.jpg" alt="Kimono competição" loading="lazy"></div>
+        <div class="product-body">
+          <span class="cat">Kimono · Gi</span>
+          <h3>Kimono GB Competição — Leve</h3>
+          <span class="product-price">€109,90</span>
+          <a class="btn btn-primary" href="#" data-fallback>Adicionar ao carrinho</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="nav-logo">
+          <span class="nav-logo-mark"><img src="assets/logo.png" alt="Gracie Barra Braga — Brazilian Jiu-Jitsu"></span>
+          <span class="nav-logo-text">GRACIE BARRA<small>BRAGA · PORTUGAL</small></span>
+        </a>
+        <p>Mais do que lutar, aprendes a vencer dentro e fora do tatami. Jiu-Jitsu para todos, em Braga.</p>
+      </div>
+      <div>
+        <h4>Loja</h4>
+        <ul>
+          <li><a href="#">Kimonos (Gi)</a></li>
+          <li><a href="#">Faixas</a></li>
+          <li><a href="#">Rashguards</a></li>
+          <li><a href="#">Acessórios</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Apoio</h4>
+        <ul>
+          <li><a href="index.html#contacto">Contacto</a></li>
+          <li><a href="#">Envios e devoluções</a></li>
+          <li><a href="#">Guia de tamanhos</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2025 Gracie Barra Braga · Jiu-Jitsu For Everyone®</span>
+      <span><a href="#">Política de Privacidade</a> · <a href="#">Termos e Condições</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Reveal + tatami
+const obs=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal,.tatami').forEach(el=>obs.observe(el));
+// Menu mobile
+const t=document.getElementById('navToggle'),l=document.getElementById('navLinks');
+t.addEventListener('click',()=>l.classList.toggle('open'));
+// Filtro de categorias (client-side, leve)
+const cats=document.getElementById('cats'),grid=document.getElementById('productGrid');
+cats.addEventListener('click',e=>{
+  const b=e.target.closest('.chip'); if(!b) return;
+  cats.querySelectorAll('.chip').forEach(c=>c.classList.remove('active'));
+  b.classList.add('active');
+  const cat=b.dataset.cat;
+  grid.querySelectorAll('.product').forEach(p=>{
+    p.style.display=(cat==='todos'||p.dataset.cat===cat)?'':'none';
+  });
+});
+</script>
+
+<!-- =====================================================================
+     SHOPIFY BUY BUTTON — integração leve (carrega só nesta página)
+     ---------------------------------------------------------------------
+     Como ativar (1 vez):
+     1. No admin Shopify: Definições → Apps e canais de venda → "Buy Button".
+     2. Criar um Buy Button para cada produto e copiar o ID do produto.
+     3. Preencher SHOPIFY_DOMAIN e STOREFRONT_TOKEN abaixo, e mapear cada
+        ID de produto ao respetivo <div id="product-..."> do catálogo.
+     Enquanto não estiver configurado, os botões "data-fallback" ficam
+     visíveis como maquete. Ao configurar, os contentores Shopify
+     substituem-nos automaticamente.
+     ===================================================================== -->
+<script>
+const SHOPIFY_DOMAIN='SUA-LOJA.myshopify.com';      // TODO substituir
+const STOREFRONT_TOKEN='SEU_STOREFRONT_ACCESS_TOKEN'; // TODO substituir
+const SHOPIFY_PRODUCTS=[
+  // { node:'product-gi-adulto', id:'ID_DO_PRODUTO_SHOPIFY' },
+];
+
+(function(){
+  if(SHOPIFY_DOMAIN.startsWith('SUA-LOJA')||!SHOPIFY_PRODUCTS.length) return; // ainda em maquete
+  const load=()=>{
+    const client=ShopifyBuy.buildClient({domain:SHOPIFY_DOMAIN,storefrontAccessToken:STOREFRONT_TOKEN});
+    ShopifyBuy.UI.onReady(client).then(ui=>{
+      SHOPIFY_PRODUCTS.forEach(p=>{
+        const host=document.getElementById(p.node);
+        if(!host) return;
+        host.closest('.product-body').querySelector('[data-fallback]')?.remove();
+        ui.createComponent('product',{
+          id:p.id,node:host,moneyFormat:'%E2%82%AC%7B%7Bamount_with_comma_separator%7D%7D',
+          options:{product:{contents:{img:false,title:false,price:false},text:{button:'Adicionar ao carrinho'}}}
+        });
+      });
+    });
+  };
+  const s=document.createElement('script');
+  s.async=true;
+  s.src='https://sdks.shopifycdn.com/buy-button/latest/buy-button-storefront.min.js';
+  s.onload=()=>window.ShopifyBuy&&window.ShopifyBuy.UI?load():load();
+  document.head.appendChild(s);
+})();
+</script>
+</body>
+</html>
